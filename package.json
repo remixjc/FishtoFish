@@ -1,0 +1,19 @@
+{
+  "name": "fish-to-fish",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test tests/*.test.mjs",
+    "build": "tsc --noEmit && vite build --base=./",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3",
+    "typescript": "5.9",
+    "vite": "^7.3.8"
+  }
+}

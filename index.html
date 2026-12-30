@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#062557" />
+    <meta
+      name="description"
+      content="在珊瑚海里追逐小鱼，冲刺躲过鲨群，选择进化能力，挑战金甲鲨。"
+    />
+    <meta
+      property="og:image"
+      content="https://ghio.remixjc.cn/FishtoFish/cover.webp"
+    />
+    <link rel="icon" href="./fish0.webp" />
+    <link rel="preload" as="image" href="./reef.webp" />
+    <link rel="preload" as="image" href="./logo.webp" />
+    <title>大鱼吃小鱼</title>
+  </head>
+  <body>
+    <main>
+      <div id="sea" aria-label="珊瑚海游戏区域"></div>
+      <div id="bubbles" aria-hidden="true"></div>
+      <div id="home">
+        <div id="cast" aria-hidden="true"></div>
+        <div id="record" class="glass">
+          <i data-icon="cup"></i>最高分 <b id="best">0</b>
+        </div>
+        <h1>
+          <img src="./logo.webp" width="1498" height="488" alt="大鱼吃小鱼" />
+        </h1>
+        <div id="actions">
+          <button class="primary" id="start" disabled>
+            <i data-icon="play"></i><span>准备中…</span>
+          </button>
+          <div class="row">
+            <button id="guide" class="glass">
+              <i data-icon="help"></i>玩法说明
+            </button>
+            <button id="book" class="glass">
+              <i data-icon="book"></i>鱼类图鉴
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id="hud" hidden>
+        <div class="glass" id="life">
+          <div id="hearts"></div>
+          <b id="score">0</b>
+        </div>
+        <div class="glass" id="growth">
+          <b id="level"></b>
+          <div id="track"><div></div></div>
+          <span id="progress"></span>
+        </div>
+        <div id="combo"></div>
+        <div id="notice" role="status"></div>
+        <div id="joystick" hidden><div></div></div>
+        <button id="dash" aria-label="冲刺">
+          <i data-icon="bolt"></i><b>冲刺</b>
+        </button>
+        <div id="hint"></div>
+      </div>
+      <div id="tools">
+        <button id="sound" class="glass icon" aria-label="关闭音效"></button>
+        <button id="full" class="glass icon" aria-label="全屏">
+          <i data-icon="full"></i>
+        </button>
+        <button id="pause" class="glass icon" aria-label="暂停" hidden>
+          <i data-icon="pause"></i>
+        </button>
+      </div>
+      <dialog aria-labelledby="heading"><div id="panel"></div></dialog>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
